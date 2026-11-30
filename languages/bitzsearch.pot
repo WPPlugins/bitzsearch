@@ -1,0 +1,60 @@
+# Copyright (C) 2026 BitzSearch
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: BitzSearch 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/bitzsearch\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-11-27T11:01:12+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: bitzsearch\n"
+
+#. Plugin Name of the plugin
+#. Author of the plugin
+#: bitzsearch.php
+msgid "BitzSearch"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: bitzsearch.php
+msgid "https://wordpress.org/plugins/bitzsearch/"
+msgstr ""
+
+#. Description of the plugin
+#: bitzsearch.php
+msgid "Lets the BitzSearch service set the SEO title, meta description, focus keyphrase and canonical URL of the posts it publishes, in Yoast SEO, Rank Math or SEOPress. It only touches posts published by BitzSearch."
+msgstr ""
+
+#. Author URI of the plugin
+#: bitzsearch.php
+msgid "https://bitzsearch.com"
+msgstr ""
+
+#: bitzsearch.php:219
+msgid "Id of the BitzSearch text this post was published from."
+msgstr ""
+
+#: bitzsearch.php:241
+msgid "SEO title set by BitzSearch."
+msgstr ""
+
+#: bitzsearch.php:242
+msgid "Meta description set by BitzSearch."
+msgstr ""
+
+#: bitzsearch.php:243
+msgid "Focus keyphrase set by BitzSearch."
+msgstr ""
+
+#: bitzsearch.php:244
+msgid "Canonical URL set by BitzSearch."
+msgstr ""
+
+#: bitzsearch.php:438
+msgid "What BitzSearch set in the SEO plugins for this post."
+msgstr ""
